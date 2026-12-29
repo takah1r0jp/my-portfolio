@@ -1,7 +1,6 @@
 import Image from "next/image"
 import { ArrowUpRight, Github } from "lucide-react"
 
-import ThemeToggle from "@/components/ThemeToggle"
 import BookShelf from "@/components/BookShelf"
 import { bookShelfContent } from "@/data/content"
 import { portfolio } from "@/data/portfolio"
@@ -18,7 +17,6 @@ export default function Home() {
         <nav className="site-nav" aria-label="ページ内ナビゲーション">
           {sectionLinks.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
         </nav>
-        <ThemeToggle />
       </header>
 
       <section id="top" className="hero section-grid">
