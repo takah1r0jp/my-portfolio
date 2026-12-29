@@ -1,10 +1,10 @@
 # トップ画面の微調整 Intent
 
-- Status: In progress
+- Status: Closed
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 承認済みの変更をcommit・pushする
-- Blocker: ユーザーのプレビュー確認待ち
+- Next action: なし
+- Blocker: なし
 
 ## Problem
 

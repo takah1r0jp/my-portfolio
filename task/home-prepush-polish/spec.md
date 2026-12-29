@@ -1,9 +1,9 @@
 # トップ画面の微調整 Spec
 
-- Status: In progress
+- Status: Closed
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 承認済み変更のcommit・push
+- Next action: なし
 - Blocker: なし
 
 ## Requirements

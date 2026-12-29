@@ -1,9 +1,9 @@
 # トップ画面の微調整 Plan
 
-- Status: In progress
+- Status: Closed
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: commit・pushして結果を記録する
+- Next action: なし
 - Blocker: なし
 
 ## Order of work
@@ -17,7 +17,11 @@
 - [x] test・lint・buildを実行する。Proof: `npm test` 6件成功、`npm run lint`成功、`npm run build`成功。
 - [ ] ブラウザーでPC・タブレット・モバイル幅の画面を確認する。Proof: Playwright CLIの起動が完了せず、Chromeからローカルページを開いても画面が空白のため未確認。サーバー自体はHTTP 200を返す。
 - [x] ローカルURLをユーザーに提示した。Proof: `http://127.0.0.1:3000`。ユーザーはcommit・pushを明示的に依頼した。
-- [ ] 関連差分をSemantic Commit Messageでcommitし、origin/mainへpushする。Proof: commit hashとpush結果を完了後に記録する。
+- [x] 関連差分をcommit・pushした。Proof: `0269e23 feat: refine portfolio hero and social links` を `origin/main` へpush。
+
+## Completion note
+
+- UIの実ブラウザー確認は環境のChromeが空白表示になり未完了。production build成功、ローカルサーバーはHTTP 200、QiitaアイコンもHTTP 200を確認した。ユーザーのcommit・push指示を受けて公開反映へ進んだ。
 
 ## Files that change
 
