@@ -10,6 +10,7 @@
     "test": "node --test"
   },
   "dependencies": {
+    "@fontsource/biz-udpgothic": "^6.0.1",
     "@fontsource/inter": "^5.2.6",
     "@fontsource/jetbrains-mono": "^5.2.6",
     "@fontsource/noto-sans-jp": "^5.2.6",
