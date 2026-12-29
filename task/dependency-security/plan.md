@@ -1,9 +1,9 @@
 # 依存パッケージ脆弱性修正 Plan
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: safe fixを適用する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Order of work
@@ -12,7 +12,7 @@
 - [x] `npm audit fix --dry-run --json` でmajorを越えずに可能な修正を調べる。Proof: dry-runが複数の互換更新を提案した。
 - [x] `npm audit fix` を実行し、変更された依存と残存脆弱性を確認する。Proof: compatible updatesと、PostCSS 8.5.35 overrideを追加。再監査で0件。
 - [x] test・lint・build・auditを再実行する。Proof: `npm audit` 0件、`npm test` 6件成功、`npm run lint`成功、`npm run build`成功。
-- [ ] 変更をコミット・pushし、Vercel statusを確認する。
+- [x] 変更をコミット・pushし、Vercel statusを確認する。Proof: `27463ed fix: resolve dependency security vulnerabilities` を `origin/main` へpush。GitHubのVercel statusは `success`。
 
 ## Files that change
 

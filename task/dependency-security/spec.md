@@ -1,9 +1,9 @@
 # 依存パッケージ脆弱性修正 Spec
 
-- Status: Verified
+- Status: Closed
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 変更をpushして本番デプロイを確認する
+- Next action: 完了
 - Blocker: なし
 
 ## Requirements
@@ -25,6 +25,7 @@
 - `npm test`: 6件成功。
 - `npm run lint`: 成功。Next.js 15.5.31 の `next lint` 廃止予定警告あり。
 - `npm run build`: 成功。`/` は静的ページとして生成。
+- Vercel Production: commit `27463ed` のstatusが `success`。
 
 ## Areas of concern
 

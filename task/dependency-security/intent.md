@@ -1,9 +1,9 @@
 # 依存パッケージ脆弱性修正 Intent
 
-- Status: Verified
+- Status: Closed
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 変更をpushし、Vercel Productionを確認する
+- Next action: 完了
 - Blocker: なし
 
 ## Problem
