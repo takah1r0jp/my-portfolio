@@ -1,5 +1,8 @@
 export const portfolio = {
-  name: "鶴巻 敬大",
+  name: {
+    family: "鶴巻",
+    given: "敬大",
+  },
   nameEn: "Takahiro Tsurumaki",
   role: "AI Engineer / Software Engineer",
   statement: "研究から、使える AI プロダクトへ。",

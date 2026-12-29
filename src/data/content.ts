@@ -2,8 +2,7 @@ export const bookShelfContent = {
   ja: {
     navigation: "Books",
     title: "Books",
-    introduction:
-      "読んだ本と、今読んでいる本を記録しています。印象に残ったことや感想も、少しずつ追加していきます。",
+    introduction: "今までに読んだ本を記録しています。",
     author: "著者",
     publisher: "出版社",
     read: "読了",
