@@ -1,9 +1,9 @@
 # Hero 氏名フォント変更 Plan
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 変更をpushし、Vercel Productionの結果を確認する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Order of work
@@ -12,7 +12,7 @@
 - [x] BIZ UDPゴシック Bold を追加し、日本語氏名見出しだけに適用する。Proof: `package.json`、`package-lock.json`、`src/app/globals.css`。
 - [x] Playwrightでデスクトップ・モバイルの氏名と英字名のフォント、レイアウトを確認する。Proof: 1440×900・390×844で日本語は BIZ UDPGothic、英字は Inter。横はみ出しなし。
 - [x] test・lint・buildを実行する。Proof: `npm test` 6件成功、`npm run lint` 成功、`npm run build` 成功。
-- [ ] 変更をコミット・pushし、Vercel Productionのstatusを確認する。Proof: commit hashと成功したVercel status。
+- [x] 変更をコミット・pushし、Vercel Productionのstatusを確認する。Proof: `dc624fa feat: use BIZ UDP Gothic for hero name` を `origin/main` へpush。GitHubのVercel statusは `success`。
 
 ## Files that change
 
