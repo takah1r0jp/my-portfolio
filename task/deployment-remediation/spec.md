@@ -1,9 +1,9 @@
 # Vercel デプロイ復旧 Spec
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 依存更新後のテスト・lint・buildを実行する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Requirements
@@ -20,6 +20,14 @@
 - インストール済み Next.js が 15.5.31 である。
 - `npm test`、`npm run lint`、`npm run build` が成功する。
 - Vercel が最新コミットを Production へデプロイし、GitHub status が success になる。
+
+## Verification result
+
+- `next` と `eslint-config-next`: 15.5.31。
+- `npm test`: 6件成功。
+- `npm run lint`: 成功。`next lint` の廃止予定警告あり。
+- `npm run build`: 成功。
+- Vercel Production: GitHub status success（修正コミット `948187e`）。
 
 ## Areas of concern
 
