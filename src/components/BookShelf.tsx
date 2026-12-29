@@ -10,6 +10,32 @@ import paginateBooks from "@/lib/paginateBooks.cjs"
 const pageSize = 12
 const copy = bookShelfContent.ja
 
+type BookCoverProps = {
+  cover: string | null
+  title: string
+  noCoverLabel: string
+}
+
+function BookCover({ cover, title, noCoverLabel }: BookCoverProps) {
+  const [failed, setFailed] = useState(false)
+
+  if (!cover || failed) {
+    return <span>{noCoverLabel}</span>
+  }
+
+  return (
+    <Image
+      src={cover}
+      alt={`${title}の表紙`}
+      fill
+      unoptimized
+      loading="lazy"
+      sizes="(max-width: 600px) 45vw, (max-width: 1000px) 30vw, 22vw"
+      onError={() => setFailed(true)}
+    />
+  )
+}
+
 export default function BookShelf() {
   const [requestedPage, setRequestedPage] = useState(1)
   const { page, pageCount, items: visibleBooks } = paginateBooks(
@@ -77,16 +103,11 @@ export default function BookShelf() {
           <li key={book.id}>
             <article className="book-card" aria-labelledby={`book-${book.id}`}>
               <div className="book-card__cover">
-                {book.cover ? (
-                  <Image
-                    src={book.cover}
-                    alt={`${book.title}の表紙`}
-                    fill
-                    sizes="(max-width: 600px) 45vw, (max-width: 1000px) 30vw, 22vw"
-                  />
-                ) : (
-                  <span>{copy.noCover}</span>
-                )}
+                <BookCover
+                  cover={book.cover}
+                  title={book.title}
+                  noCoverLabel={copy.noCover}
+                />
               </div>
               <div className="book-card__content">
                 <div className="book-card__labels">

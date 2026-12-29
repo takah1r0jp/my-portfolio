@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --test"
+    "test": "node --test",
+    "book:lookup-cover": "node scripts/lookup-book-cover.cjs"
   },
   "dependencies": {
     "@fontsource/biz-udpgothic": "^6.0.1",
