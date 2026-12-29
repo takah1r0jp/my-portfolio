@@ -8,8 +8,8 @@
 @import "@fontsource/biz-udpgothic/japanese-700.css";
 @import "@fontsource/jetbrains-mono/400.css";
 
-:root { --background: #f4f3ef; --surface: #eae9e4; --foreground: #161616; --muted: #64635f; --line: #d2d1ca; --soft-line: #deddd7; --grid: rgba(22,22,22,.055); --inverse: #161616; --inverse-foreground: #f4f3ef; --header-background: rgba(244,243,239,.78); }
-:root[data-theme="dark"] { --background: #141414; --surface: #1d1d1d; --foreground: #f1f0eb; --muted: #b2b0aa; --line: #393939; --soft-line: #2b2b2b; --grid: rgba(241,240,235,.07); --inverse: #f1f0eb; --inverse-foreground: #141414; --header-background: rgba(20,20,20,.78); }
+:root { color-scheme: dark; --background: #141414; --surface: #1d1d1d; --foreground: #f1f0eb; --muted: #b2b0aa; --line: #393939; --soft-line: #2b2b2b; --grid: rgba(241,240,235,.07); --inverse: #f1f0eb; --inverse-foreground: #141414; --header-background: rgba(20,20,20,.78); }
+:root[data-theme="light"] { color-scheme: light; --background: #f4f3ef; --surface: #eae9e4; --foreground: #161616; --muted: #64635f; --line: #d2d1ca; --soft-line: #deddd7; --grid: rgba(22,22,22,.055); --inverse: #161616; --inverse-foreground: #f4f3ef; --header-background: rgba(244,243,239,.78); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background-color: var(--background); background-image: linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px); background-size: 34px 34px; color: var(--foreground); font-family: "Inter","Noto Sans JP",system-ui,sans-serif; -webkit-font-smoothing: antialiased; }

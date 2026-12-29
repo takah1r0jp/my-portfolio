@@ -6,13 +6,13 @@ import { useEffect, useState } from "react"
 type Theme = "light" | "dark"
 
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>("light")
+  const [theme, setTheme] = useState<Theme>("dark")
 
   useEffect(() => {
-    if (window.localStorage.getItem("theme") === "dark") {
-      setTheme("dark")
-      document.documentElement.dataset.theme = "dark"
-    }
+    const savedTheme = window.localStorage.getItem("theme")
+    const initialTheme: Theme = savedTheme === "light" ? "light" : "dark"
+    setTheme(initialTheme)
+    document.documentElement.dataset.theme = initialTheme
   }, [])
 
   const toggleTheme = () => {
