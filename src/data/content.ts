@@ -1,3 +1,40 @@
+export const bookShelfContent = {
+  ja: {
+    navigation: "本棚",
+    title: "本棚",
+    introduction:
+      "読んだ本と、今読んでいる本を記録しています。印象に残ったことや感想も、少しずつ追加していきます。",
+    author: "著者",
+    publisher: "出版社",
+    read: "読了",
+    reading: "読書中",
+    noCover: "表紙画像は未登録です",
+    summary: "概要",
+    reflection: "感想を読む",
+    pagination: "本棚のページ移動",
+    page: "ページ",
+    previous: "前へ",
+    next: "次へ",
+  },
+  en: {
+    navigation: "Books",
+    title: "Bookshelf",
+    introduction:
+      "A record of books I have read and am reading. I will add notable ideas and reflections over time.",
+    author: "Author",
+    publisher: "Publisher",
+    read: "Read",
+    reading: "Reading",
+    noCover: "Cover image not added",
+    summary: "Summary",
+    reflection: "Read reflection",
+    pagination: "Bookshelf pages",
+    page: "Page",
+    previous: "Previous",
+    next: "Next",
+  },
+} as const
+
 export const translations = {
   ja: {
     // Navigation

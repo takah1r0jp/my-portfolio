@@ -4,12 +4,11 @@ export const portfolio = {
   role: "AI Engineer / Software Engineer",
   statement: "研究から、使える AI プロダクトへ。",
   introduction:
-    "東北大学大学院で、MLLM を用いた製品画像の異常検知を研究しています。AI の可能性を、実際に使える体験へ落とし込むことに関心があります。",
+    "2026年9月に東北大学大学院を修了し、現在は理化学研究所（RIKEN）に所属しています。MLLM の Visual Reasoning を中心に、マルチモーダルモデルが視覚情報を使って推論する能力を研究しています。",
   links: [
     { label: "GitHub", href: "https://github.com/takah1r0jp" },
     { label: "Qiita", href: "https://qiita.com/takah1r0_tt" },
     { label: "X", href: "https://x.com/TCvlab78380" },
-    { label: "Email", href: "mailto:takahiro.cvdev@gmail.com" },
   ],
   projects: [
     {
