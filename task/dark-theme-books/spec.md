@@ -1,9 +1,9 @@
 # ダークテーマとBooks表記 Spec
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 変更をpushし、Vercel Productionを確認する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Requirements
@@ -29,6 +29,7 @@
 - 切替でlightになりlocalStorageへ保存。reload後もlightを復元。ボタンの切替ラベルも確認。
 - Playwrightで1440×900と390×844を確認。横はみ出しなし。
 - `npm test`: 6件成功。`npm run lint` と `npm run build` が成功。
+- Vercel Production: commit `1d470d9` のstatusが `success`。
 
 ## Areas of concern
 

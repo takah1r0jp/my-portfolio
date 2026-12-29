@@ -1,9 +1,9 @@
 # ダークテーマとBooks表記 Intent
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: 変更をpushし、Vercel Productionを確認する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Problem

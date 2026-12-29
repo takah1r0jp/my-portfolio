@@ -1,9 +1,9 @@
 # ダークテーマとBooks表記 Plan
 
-- Status: In progress
+- Status: Verified
 - Owner: Codex
 - Updated: 2026-12-29
-- Next action: テーマ初期値、CSS、Booksラベルを更新する
+- Next action: 完了。次の依頼まで待つ
 - Blocker: なし
 
 ## Order of work
@@ -13,7 +13,7 @@
 - [x] 日本語・英語のナビと見出しをBooksに統一する。Proof: `src/data/content.ts` の各navigation/titleがBooks。
 - [x] Playwrightで保存なし・保存済みlightの表示とデスクトップ・モバイルを確認する。Proof: 保存なしはdark、light切替後reloadでlight復元。1440×900・390×844で横はみ出しなし。
 - [x] test・lint・buildを実行する。Proof: `npm test` 6件成功、`npm run lint`成功、`npm run build`成功。
-- [ ] 変更をコミット・pushし、Vercel Productionの結果を確認する。
+- [x] 変更をコミット・pushし、Vercel Productionの結果を確認する。Proof: `1d470d9 feat: default to dark theme and rename books section` を `origin/main` へpush。Vercel statusは `success`。
 
 ## Files that change
 
