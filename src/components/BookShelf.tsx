@@ -7,7 +7,7 @@ import { bookShelfContent } from "@/data/content"
 import { books } from "@/data/books"
 import paginateBooks from "@/lib/paginateBooks.cjs"
 
-const pageSize = 12
+const pageSize = 8
 const copy = bookShelfContent.ja
 
 type BookCoverProps = {
@@ -51,9 +51,7 @@ export default function BookShelf() {
   return (
     <section id="books" className="books-section" aria-labelledby="books-title">
       <div className="books-section__intro">
-        <p className="eyebrow">Reading list</p>
         <h2 id="books-title">{copy.title}</h2>
-        <p className="books-section__description">{copy.introduction}</p>
       </div>
 
       {pageCount > 1 && (

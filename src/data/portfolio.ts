@@ -4,7 +4,7 @@ export const portfolio = {
     given: "敬大",
   },
   nameEn: "Takahiro Tsurumaki",
-  role: "AI Engineer / Software Engineer",
+  role: "AI Researcher / Software Engineer",
   statement: "研究から、使える AI プロダクトへ。",
   introduction:
     "2026年9月に東北大学大学院を修了し、現在は理化学研究所（RIKEN）に所属しています。MLLM の Visual Reasoning を中心に、マルチモーダルモデルが視覚情報を使って推論する能力を研究しています。",

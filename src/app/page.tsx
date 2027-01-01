@@ -13,8 +13,9 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a href="#top" className="wordmark" aria-label="ページの先頭へ">TT<span>_</span></a>
-        <nav className="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="/" className="wordmark" aria-label="Home">Takahiro Tsurumaki</a>
+        <nav className="site-nav" aria-label="サイトナビゲーション">
+          <a href="/about">About</a>
           {sectionLinks.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
         </nav>
       </header>
@@ -23,11 +24,11 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">{portfolio.role}</p>
           <h1>
-            <span className="hero-name-line">{portfolio.name.family}</span>
-            <span className="hero-name-line hero-name-line--given">{portfolio.name.given}</span>
+            <span className="hero-name-line">
+              {portfolio.name.family}<span className="hero-name-line__given">{portfolio.name.given}</span>
+            </span>
             <span className="hero-name-en">{portfolio.nameEn}</span>
           </h1>
-          <p className="hero-statement">{portfolio.statement}</p>
           <p className="hero-introduction">{portfolio.introduction}</p>
           <div className="hero-links">
             {portfolio.links.map((link) => (
@@ -60,6 +61,16 @@ export default function Home() {
       </section>
 
       <BookShelf />
+      <footer className="site-footer">
+        <p className="site-footer__copyright">© {new Date().getFullYear()} Takahiro Tsurumaki</p>
+        <nav className="site-footer__links" aria-label="ソーシャルリンク">
+          {portfolio.links.map((link) => (
+            <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </footer>
     </main>
   )
 }

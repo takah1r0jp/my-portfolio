@@ -110,6 +110,14 @@ export const profileData = {
     }
   ],
 
+  articles: [
+    {
+      title: "初めてのハッカソンで最優秀賞 - 技術力に不安がある中でどう貢献したか",
+      year: "2025",
+      url: "https://qiita.com/takah1r0_tt/items/5237bdc756cd51addffa",
+    }
+  ],
+
   experience: [
     {
       company: "株式会社zero to one",
