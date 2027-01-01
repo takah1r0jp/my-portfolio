@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 import { ArrowUpRight, Github } from "lucide-react"
 
 import BookShelf from "@/components/BookShelf"
@@ -13,7 +14,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a href="/" className="wordmark" aria-label="Home">Takahiro Tsurumaki</a>
+        <Link href="/" className="wordmark" aria-label="Home">Takahiro Tsurumaki</Link>
         <nav className="site-nav" aria-label="サイトナビゲーション">
           <a href="/about">About</a>
           {sectionLinks.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
