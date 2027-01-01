@@ -24,15 +24,17 @@ function BookCover({ cover, title, noCoverLabel }: BookCoverProps) {
   }
 
   return (
-    <Image
-      src={cover}
-      alt={`${title}の表紙`}
-      fill
-      unoptimized
-      loading="lazy"
-      sizes="(max-width: 600px) 45vw, (max-width: 1000px) 30vw, 22vw"
-      onError={() => setFailed(true)}
-    />
+    <div className="book-card__image">
+      <Image
+        src={cover}
+        alt={`${title}の表紙`}
+        fill
+        unoptimized
+        loading="lazy"
+        sizes="(max-width: 600px) 45vw, (max-width: 1000px) 30vw, 22vw"
+        onError={() => setFailed(true)}
+      />
+    </div>
   )
 }
 
